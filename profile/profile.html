@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الملف الشخصي</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="profile-header">
+    <div class="image-wrapper">
+      <img src="../images/profile.jpg" id="profileImage" alt="Profile">
+      <input type="file" id="imageInput" accept="image/*" hidden>
+      <button id="changeImageBtn">تغيير الصورة</button>
+    </div>
+
+    <h2 id="profileName">Peacock Designer</h2>
+  </header>
+
+  <!-- ===== الإحصائيات ===== -->
+  <section class="stats">
+    <div>
+      <span id="designCount">4</span>
+      <p>تصميم</p>
+    </div>
+    <div>
+      <span>128</span>
+      <p>إعجاب</p>
+    </div>
+  </section>
+
+  <!-- ===== الأزرار ===== -->
+  <section class="actions">
+    <button id="publishBtn" class="publish">
+      نشر تصميم
+    </button>
+
+    <button onclick="alert('الميزة دي لسه 👀')">
+      تعديل البيانات
+    </button>
+  </section>
+
+  <script src="profile.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #020024, #090979, #000);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===== الكارت الأساسي ===== */
+.upload-container {
+  width: 100%;
+  max-width: 450px;
+  background: rgba(15, 15, 35, 0.85);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(30, 144, 255, 0.3);
+  animation: fadeIn 0.6s ease;
+}
+
+/* ===== العنوان ===== */
+.upload-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #1e90ff, #00d4ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ===== الفورم ===== */
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ===== الليبل ===== */
+.upload-form label {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 5px;
+}
+
+/* ===== الإدخالات ===== */
+.upload-form input,
+.upload-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.upload-form input:focus,
+.upload-form textarea:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 12px rgba(30, 144, 255, 0.5);
+}
+
+.upload-form textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* ===== رفع الصورة ===== */
+.file-upload {
+  border: 2px dashed rgba(30, 144, 255, 0.6);
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.file-upload:hover {
+  background: rgba(30, 144, 255, 0.1);
+}
+
+.file-upload input {
+  display: none;
+}
+
+.file-upload span {
+  display: block;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===== زر الإرسال ===== */
+.upload-btn {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #1e90ff, #00bfff);
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(30, 144, 255, 0.4);
+}
+
+.upload-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(30, 144, 255, 0.6);
+}
+
+/* ===== رسالة ===== */
+.note {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-top: 15px;
+}
+
+/* ===== أنيميشن ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .upload-container {
+    padding: 22px;
+  }
+
+  .upload-container h2 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,108 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma;
+  background: linear-gradient(135deg, #020024, #090979, #000);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* ===== شريط المصمم ===== */
+.designer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: rgba(0,0,0,0.85);
+  border-bottom: 1px solid rgba(30,144,255,0.3);
+}
+
+.designer-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.designer-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #1e90ff;
+  object-fit: cover;
+}
+
+.designer-left h3 {
+  font-size: 16px;
+}
+
+.designer-left a {
+  font-size: 13px;
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+.designer-bar button {
+  background: none;
+  border: none;
+  color: #1e90ff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== الصورة الكبيرة ===== */
+.main-image {
+  padding: 20px;
+}
+
+.main-image img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+/* ===== المعرض ===== */
+.gallery {
+  display: flex;
+  gap: 12px;
+  padding: 0 20px;
+  overflow-x: auto;
+}
+
+.gallery img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+.gallery img:hover {
+  opacity: 1;
+  border-color: #1e90ff;
+}
+
+/* ===== الوصف ===== */
+.description {
+  padding: 20px;
+}
+
+.description h4 {
+  margin-bottom: 8px;
+  color: #1e90ff;
+}
+
+.description p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}

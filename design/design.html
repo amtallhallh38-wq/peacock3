@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>عرض التصميم</title>
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+  <!-- ===== بيانات المصمم ===== -->
+  <header class="designer-bar">
+    <div class="designer-left">
+      <img src="../images/profile.jpg" class="designer-img">
+      <div>
+        <h3>Peacock Designer</h3>
+        <a href="../profile/profile.html">@peacock.design</a>
+      </div>
+    </div>
+
+    <button onclick="history.back()">رجوع</button>
+  </header>
+
+  <!-- ===== الصورة الرئيسية ===== -->
+  <section class="main-image">
+    <img id="mainImage" src="../images/design1.jpg">
+  </section>
+
+  <!-- ===== باقي الصور ===== -->
+  <section class="gallery">
+    <img src="../images/d1.jpg" onclick="changeImage(this)">
+    <img src="../images/d1_2.jpg" onclick="changeImage(this)">
+    <img src="../images/d1_3.jpg" onclick="changeImage(this)">
+  </section>
+
+  <!-- ===== وصف التصميم ===== -->
+  <section class="description">
+    <h4>عن التصميم</h4>
+    <p>
+      تصميم مستوحى من الطبيعة والهدوء، معمول بألوان بسيطة
+      وحركات خفيفة علشان يريح العين.
+    </p>
+  </section>
+
+  <script src="view.js"></script>
+</body>
+</html>
+
+
